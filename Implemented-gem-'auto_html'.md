@@ -25,7 +25,7 @@ On the view, we need invoke auto_html buy using content_html to display the mess
 Single message display: <%= msg.content_html %>
 Multiple messages (loop):  
 
-'''
+```
 <% @msgs.each do |msg| %>
       <tr>
         <td>
@@ -33,7 +33,7 @@ Multiple messages (loop):
        </td>
       </tr>
 <% end %>
-'''
+```
 
 For more on this gem, visit pages:
 1) Main page: https://github.com/dejan/auto_html
