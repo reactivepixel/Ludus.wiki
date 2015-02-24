@@ -36,7 +36,7 @@ Multiple messages (loop):
 ```
 
 For more on this gem, visit pages:
-1) Main page: https://github.com/dejan/auto_html
-2) See filter options: https://github.com/dejan/auto_html/blob/master/lib/auto_html/filters/soundcloud.rb
-3) See demo: http://rors.org/demos/auto_html
-4) See jQuery option: https://github.com/dejan/jquery-auto_html
+#### 1) Main page: https://github.com/dejan/auto_html
+#### 2) See filter options: https://github.com/dejan/auto_html/blob/master/lib/auto_html/filters/soundcloud.rb
+#### 3) See demo: http://rors.org/demos/auto_html
+#### 4) See jQuery option: https://github.com/dejan/jquery-auto_html
