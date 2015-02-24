@@ -2,10 +2,10 @@
    Ludus uses [Devise](https://github.com/plataformatec/devise) for its user system. Devise handles all user registration, login, authentication, and sessions.
 It allows for quick user-oriented navigation throughout the app. In it's basic form, Devise creates a user database that stores an email, password, and creation/update timestamps. This also allows for the tracking of all messages on Ludus, as they all belong to a user.
 
-#Deployment 1
+#Deployment 1.0
 The purpose of this deployment was to modify the databases, processes, and views to change the output of a users email when displaying a message to the user's first and last name. To do this two columns were added, "first_name" & "last_name" to a generated migration that was then raked to modify the database. All views were updated so that each would require signing up/editing to output the first and last name fields. The message list was updated to display first and last names instead of email addresses by changing the variable on the show document.
 
 To get everything to function properly, a new controller was generated called RegistrationsController to sanitize the new parameters(The code will not accept the new parameters without the new sanitation script). After writing those, devise's routing had to be changed in the routes.rb folder to override the previous route to allow the new sanitation to commence.
 
-#Deployment 2
+#Deployment 1.1
 The purpose of this deployment was to further develop the user network. Views and controllers were generated for Users. The views to list the users by first and last name, and show extra details when clicked(Profile page). The controllers were generated to handle the user data to provide complete user list functionality.
