@@ -6,9 +6,10 @@ When displaying any message, if the user is logged in, they will be able to Edit
 
 The Channel Controller was modified:
 
+`
   def index
     @channels = Channel.all
     @msgs = Msg.all
     @msgs = Msg.order(created_at: :desc).limit(5)
     respond_with(@channels)
-  end
+  end`
