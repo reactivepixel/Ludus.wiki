@@ -22,7 +22,7 @@ end
 
 On the view, we need invoke auto_html buy using content_html to display the message in the appropriate format (video, image, etc). This is the syntax used for this implementation:
 
-Single message display: <%= msg.content_html %>
+Single message display: ```<%= msg.content_html %>```
 <p>Multiple messages (loop): </p>
 
 ```
