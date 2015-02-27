@@ -12,9 +12,10 @@ The purpose of this deployment was to further develop the user network. Views an
 
 # User Interface
 ## Gravatar
-Ludus was an empty canvas just waiting to be styled. The first design feature added to the application was a gravatar. Adding the gravatar was simple. It consisted of approximately 3-4 lines of code.  
-
-This feature locates the email address used by the user upon sign up and checks to see if that email address has an account with gravatar.com and has indeed uploaded an photo to the site. If the user has an account and a photo, it will be pulled into Ludus and will be associated with that user. If the user does not have have a photo, gravatar will generate a "retro" gravatar for the user.  
+Ludus was an empty canvas just waiting to be styled. The first design feature added to the application was a gravatar. Adding the gravatar was simple. It consisted of approximately 3-4 lines of code. This feature locates the email address used by the user upon sign up and checks to see if that email address has an account with gravatar.com and has indeed uploaded an photo to the site. If the user has an account and a photo, it will be pulled into Ludus and will be associated with that user. If the user does not have have a photo, gravatar will generate a "retro" gravatar for the user.  
 
 ## Basic Styling  
 The style for the website was inspired by Material UI (<http://www.materialui.co/colors>). All the styles were written in SCSS. Most of the pages in the application are styled based on the Material UI theme. Some pages that are not styled could have been added after the addition of this Basic Styling deployment and just simply weren't altered. The UI is open for change and is simply the beginning of many changes that could be added in the future. 
+
+## Mobile Friendly  
+An important aspect of applications today is the ability to access it on any device. So many users access the web on their phones and other mobiles devices. It is rare to find an application now that does not scale to specific devices. So, it is only natural to make this application mobile friendly. Most aspects of Ludus scale to the viewport. The messages page definitely changes the most on mobile. On mobile, the messages page will automatically scroll to the bottom in order to show the latest message and allow the user access to the text box for sending messages to the chat. 
