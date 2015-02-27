@@ -9,3 +9,10 @@ To get everything to function properly, a new controller was generated called Re
 
 #Deployment 1.1
 The purpose of this deployment was to further develop the user network. Views and controllers were generated for Users. The views to list the users by first and last name, and show extra details when clicked(Profile page). The controllers were generated to handle the user data to provide complete user list functionality.
+
+# User Interface
+_Nicole Carvalho_  
+Ludus was an empty canvas just waiting to be styled. The first design feature added to the application was a gravatar. Adding the gravatar was simple. It consisted of approximately 3-4 lines of code.  
+This feature locates the email address used by the user upon sign up and checks to see if that email address has an account with gravatar.com and has indeed uploaded an photo to the site. If the user has an account and a photo, it will be pulled into Ludus and will be associated with that user. If the user does not have have a photo, gravatar will generate a "retro" gravatar for the user. 
+
+
