@@ -29,5 +29,26 @@ The code below, however, works, but we need to get rid of extension '_html'
 
 ```<%= markdown(msg.content) %>```
 
+Additionally, I added the auto_html code for redcarped as a filter in the initializer file application.rb:
 
+```
+require 'redcarpet'
+AutoHtml.add_filter(:redcarpet).with(:renderer => Redcarpet::Render::HTML, :markdown_options => {
+  hard_wrap: true,
+  autolink: true, 
+  quote: true, 
+  fenced_code_blocks: true, 
+  strikethrough: true, 
+  underline: true, 
+  highlight: true, 
+  quote: true
+  }) do |text, options|
+  Redcarpet::Markdown.new(options[:renderer], options[:markdown_options]).render(text)
+end
+```
+
+This didn't help to add the markdown options that were not working previously though but may be a way to solve the problem.
+
+CONCLUSION:
+auto_html and markdown are working but not all options of markdown are available.
 
