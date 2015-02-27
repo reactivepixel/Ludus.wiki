@@ -14,6 +14,7 @@ The purpose of this deployment was to further develop the user network. Views an
 ## Gravatar
 Ludus was an empty canvas just waiting to be styled. The first design feature added to the application was a gravatar. Adding the gravatar was simple. It consisted of approximately 3-4 lines of code.  
 
-This feature locates the email address used by the user upon sign up and checks to see if that email address has an account with gravatar.com and has indeed uploaded an photo to the site. If the user has an account and a photo, it will be pulled into Ludus and will be associated with that user. If the user does not have have a photo, gravatar will generate a "retro" gravatar for the user. 
+This feature locates the email address used by the user upon sign up and checks to see if that email address has an account with gravatar.com and has indeed uploaded an photo to the site. If the user has an account and a photo, it will be pulled into Ludus and will be associated with that user. If the user does not have have a photo, gravatar will generate a "retro" gravatar for the user.  
 
-
+## Basic Styling  
+The style for the website was inspired by Material UI (<http://www.materialui.co/colors>). All the styles were written in SCSS. Most of the pages in the application are styled based on the Material UI theme. Some pages that are not styled could have been added after the addition of this Basic Styling deployment and just simply weren't altered. The UI is open for change and is simply the beginning of many changes that could be added in the future. 
