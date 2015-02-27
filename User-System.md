@@ -10,6 +10,13 @@ To get everything to function properly, a new controller was generated called Re
 #Deployment 1.1
 The purpose of this deployment was to further develop the user network. Views and controllers were generated for Users. The views to list the users by first and last name, and show extra details when clicked(Profile page). The controllers were generated to handle the user data to provide complete user list functionality.
 
+#Github Integration
+Github integration was added so that users could upload their Github username via account settings and generate a list of all of their public repos from git, this list also links back to the repos on Github.com. This was done using the github API and storing the user's username in a database to reference in the API url.
+
+#User Styles
+The option to choose a username color as it appears in channels has been added to account settings. This was done by saving the preferred color to the database.
+
+
 ***
 
 # User Interface 
